@@ -1,2 +1,3 @@
-Welcome to the landslides_detection wiki!
-Landslide detection tool tutorial
+Welcome to the landslide detection wiki!
+
+## Landslide detection tool tutorial
