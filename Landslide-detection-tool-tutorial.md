@@ -4,7 +4,7 @@ Follow up this tutorial to set up the landslide detection tool
 
 Landslide detection is built upon Python Based Open Source System for Geographic Object Based Image Analysis [GEOBIA](https://www.sciencedirect.com/science/article/pii/S0098300413002288) that uses the following libraries: GDAL, RSGISLib, TuiView, RIOS. 
 
-#### Minimum Requirements (Win)
+#### Minimum requirements (Win)
 - 💻  Windows OS x64. Run the Requirements file to create a python environment for this project.
 - 🐍 Python Anaconda   
 
