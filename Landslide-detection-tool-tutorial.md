@@ -5,8 +5,12 @@ Follow up this tutorial to set up the landslide detection tool
 Landslide detection is built upon Python Based Open Source System for Geographic Object Based Image Analysis [GEOBIA](https://www.sciencedirect.com/science/article/pii/S0098300413002288) that uses the following libraries: GDAL, RSGISLib, TuiView, RIOS. 
 
 #### Minimum requirements (Win)
-- 💻  Windows OS x64. Run the Requirements file to create a python environment for this project.
-- 🐍 Python Anaconda   
+- 💻  Windows OS x64.
+- 🐍 Python Anaconda
+- 📦 Python (>= 3.5)\
+- 📦 NumPy (>= 1.11.0)\
+- 📦 SciPy (>= 0.17.0)\
+- 📦 joblib (>= 0.11)
 
 ### Installation
 
@@ -63,25 +67,15 @@ conda install -c conda-forge rios
 
 For more information visit [https://anaconda.org/conda-forge/rios](rios)
 
-## Scikit Learn
+6. Scikit Learn installation
  
-### Installation
-These are the requirements needed:
-
-```
-Python (>= 3.5)\
-NumPy (>= 1.11.0)\
-SciPy (>= 0.17.0)\
-joblib (>= 0.11)
-```
-
-https://scikit-learn.org/stable/install.html
+For more information visit [https://scikit-learn.org/stable/install.html](scikit-learn)
 
 To install this package with conda run:
 ```
 conda install scikit-learn
 ```
-To install pyyaml:
+7. Install pyyaml:
 
 ```
 conda install -c anaconda pyyaml
