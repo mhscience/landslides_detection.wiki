@@ -14,7 +14,7 @@ Landslide detection is built upon Python Based Open Source System for Geographic
     conda create --name ld --file Requirements.txt
 ``` 
 
-⚠️ If this does not work, follow next steps to manually install GEOBIA, Scikit learn and additional dependencies. ⚠️ 
+⚠️ If this does not work, follow next steps to manually install GEOBIA, Scikit learn and additional dependencies.
 
 ### Alternative Installation
 
