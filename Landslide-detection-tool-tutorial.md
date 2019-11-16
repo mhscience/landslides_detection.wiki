@@ -7,9 +7,9 @@ Landslide detection is built upon Python Based Open Source System for Geographic
 #### Minimum requirements (Win)
 - 💻  Windows OS x64.
 - 🐍 Python Anaconda
-- 📦 Python (>= 3.5)\
-- 📦 NumPy (>= 1.11.0)\
-- 📦 SciPy (>= 0.17.0)\
+- 📦 Python (>= 3.5)
+- 📦 NumPy (>= 1.11.0)
+- 📦 SciPy (>= 0.17.0)
 - 📦 joblib (>= 0.11)
 
 ### Installation
